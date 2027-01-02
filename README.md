@@ -5,6 +5,8 @@
 
 **English TL;DR** — A practice-derived prompt system for short-video hooks. 22 validated hook patterns distilled from 2,259 minutes / 62,099 real Chinese subtitles, separated into a locked invariant layer and an 11-field variable layer, plus a visual "show-off" execution skill, 17 red lines, and an iteration protocol. Copy `UNIVERSAL_PROMPT.md` into any AI platform to use.
 
+> **作者 / Author：** 胡说老王旺旺旺
+
 ---
 
 ## 为什么可信
